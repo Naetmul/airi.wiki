@@ -1,5 +1,3 @@
-# VS2026 Node-Gyp Override
-
 - Branch: `fix/vs2026-node-gyp-override`
 - Scope: root workspace dependency override for Electron rebuild on Windows with VS2026
 
